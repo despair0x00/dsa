@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:34:56.172Z",
+  "updatedAt": "2026-12-23T12:35:06.737Z",
   "completedLessons": [],
   "quizAttempts": {
     "pf-1-q1": {
@@ -10,15 +10,13 @@
       "answeredAt": "2026-12-23T12:12:52.707Z"
     },
     "pf-1-q2": {
-      "selectedIndex": 1,
-      "correct": false,
+      "selectedIndex": 3,
+      "correct": true,
       "attempts": 1,
-      "answeredAt": "2026-12-23T12:34:52.383Z"
+      "answeredAt": "2026-12-23T12:35:02.818Z"
     }
   },
-  "missedQuestionIds": [
-    "pf-1-q2"
-  ],
+  "missedQuestionIds": [],
   "streakDays": 1,
   "lastActiveDate": "2026-12-23",
   "drillHistory": [],
