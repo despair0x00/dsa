@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:35:25.931Z",
+  "updatedAt": "2026-12-23T12:36:51.688Z",
   "completedLessons": [
     "conditionals-loops-range"
   ],
@@ -22,6 +22,12 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-23T12:35:17.727Z"
+    },
+    "pf-2-q1": {
+      "selectedIndex": 0,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-23T12:36:47.870Z"
     }
   },
   "missedQuestionIds": [],
