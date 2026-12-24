@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:37:41.546Z",
+  "updatedAt": "2026-12-24T01:55:00.843Z",
   "completedLessons": [
     "conditionals-loops-range",
     "functions-defaults-scope"
@@ -41,11 +41,19 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-23T12:37:15.833Z"
+    },
+    "pf-3-q1": {
+      "selectedIndex": 1,
+      "correct": false,
+      "attempts": 1,
+      "answeredAt": "2026-12-24T01:54:56.748Z"
     }
   },
-  "missedQuestionIds": [],
-  "streakDays": 1,
-  "lastActiveDate": "2026-12-23",
+  "missedQuestionIds": [
+    "pf-3-q1"
+  ],
+  "streakDays": 2,
+  "lastActiveDate": "2026-12-24",
   "drillHistory": [],
   "theme": "light"
 }
