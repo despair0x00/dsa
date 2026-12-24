@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:55:39.865Z",
+  "updatedAt": "2026-12-24T01:55:48.504Z",
   "completedLessons": [
     "conditionals-loops-range",
-    "functions-defaults-scope"
+    "functions-defaults-scope",
+    "lists-tuples-slicing"
   ],
   "quizAttempts": {
     "pf-1-q1": {
@@ -53,6 +54,12 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-24T01:55:36.018Z"
+    },
+    "pf-3-q3": {
+      "selectedIndex": 3,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-24T01:55:44.291Z"
     }
   },
   "missedQuestionIds": [],
