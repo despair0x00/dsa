@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T02:04:43.928Z",
+  "updatedAt": "2026-12-24T02:04:53.047Z",
   "completedLessons": [
     "conditionals-loops-range",
     "functions-defaults-scope",
@@ -12,6 +12,12 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-24T02:04:39.845Z"
+    },
+    "git-1-q2": {
+      "selectedIndex": 2,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-24T02:04:49.329Z"
     },
     "pf-1-q1": {
       "selectedIndex": 2,
