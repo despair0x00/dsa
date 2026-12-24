@@ -1,12 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:55:48.504Z",
+  "updatedAt": "2026-12-24T02:04:43.928Z",
   "completedLessons": [
     "conditionals-loops-range",
     "functions-defaults-scope",
     "lists-tuples-slicing"
   ],
   "quizAttempts": {
+    "git-1-q1": {
+      "selectedIndex": 2,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-24T02:04:39.845Z"
+    },
     "pf-1-q1": {
       "selectedIndex": 2,
       "correct": true,
