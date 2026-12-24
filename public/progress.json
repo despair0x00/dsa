@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T02:04:53.047Z",
+  "updatedAt": "2026-12-24T02:05:02.342Z",
   "completedLessons": [
     "conditionals-loops-range",
     "functions-defaults-scope",
+    "git-core-workflow",
     "lists-tuples-slicing"
   ],
   "quizAttempts": {
@@ -18,6 +19,12 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-24T02:04:49.329Z"
+    },
+    "git-1-q3": {
+      "selectedIndex": 2,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-24T02:04:58.475Z"
     },
     "pf-1-q1": {
       "selectedIndex": 2,
