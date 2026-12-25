@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T02:23:09.699Z",
+  "updatedAt": "2026-12-25T02:49:57.267Z",
   "completedLessons": [
     "conditionals-loops-range",
     "functions-defaults-scope",
@@ -25,6 +25,12 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-24T02:04:58.475Z"
+    },
+    "git-2-q1": {
+      "selectedIndex": 0,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-25T02:49:53.344Z"
     },
     "pf-1-q1": {
       "selectedIndex": 2,
@@ -82,8 +88,8 @@
     }
   },
   "missedQuestionIds": [],
-  "streakDays": 2,
-  "lastActiveDate": "2026-12-24",
+  "streakDays": 3,
+  "lastActiveDate": "2026-12-25",
   "drillHistory": [],
   "theme": "light"
 }
