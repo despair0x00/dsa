@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T02:52:02.832Z",
+  "updatedAt": "2026-12-25T02:52:23.709Z",
   "completedLessons": [
     "conditionals-loops-range",
+    "dicts-sets-comprehensions",
     "functions-defaults-scope",
     "git-core-workflow",
     "gitignore-hygiene",
@@ -20,6 +21,12 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-25T02:51:58.817Z"
+    },
+    "ds-1-q3": {
+      "selectedIndex": 0,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-25T02:52:19.802Z"
     },
     "git-1-q1": {
       "selectedIndex": 2,
