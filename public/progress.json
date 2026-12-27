@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T17:19:44.778Z",
+  "updatedAt": "2026-12-27T17:34:03.214Z",
   "completedLessons": [
     "conditionals-loops-range",
     "dicts-sets-comprehensions",
@@ -46,6 +46,12 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-27T17:19:40.834Z"
+    },
+    "fa-1-q1": {
+      "selectedIndex": 0,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-27T17:33:58.593Z"
     },
     "git-1-q1": {
       "selectedIndex": 2,
@@ -142,5 +148,5 @@
   "streakDays": 1,
   "lastActiveDate": "2026-12-27",
   "drillHistory": [],
-  "theme": "light"
+  "theme": "dark"
 }
