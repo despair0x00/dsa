@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T17:34:26.815Z",
+  "updatedAt": "2026-12-27T17:34:57.367Z",
   "completedLessons": [
     "conditionals-loops-range",
     "dicts-sets-comprehensions",
@@ -8,7 +8,8 @@
     "functions-defaults-scope",
     "git-core-workflow",
     "gitignore-hygiene",
-    "lists-tuples-slicing"
+    "lists-tuples-slicing",
+    "uvicorn-routes-params"
   ],
   "quizAttempts": {
     "ds-1-q1": {
@@ -58,6 +59,12 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-27T17:34:22.998Z"
+    },
+    "fa-1-q3": {
+      "selectedIndex": 1,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-27T17:34:53.323Z"
     },
     "git-1-q1": {
       "selectedIndex": 2,
