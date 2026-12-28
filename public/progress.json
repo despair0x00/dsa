@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T17:34:57.367Z",
+  "updatedAt": "2026-12-28T07:40:24.559Z",
   "completedLessons": [
     "conditionals-loops-range",
     "dicts-sets-comprehensions",
@@ -102,6 +102,12 @@
       "attempts": 1,
       "answeredAt": "2026-12-25T02:50:49.338Z"
     },
+    "http-1-q1": {
+      "selectedIndex": 1,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-28T07:40:20.435Z"
+    },
     "pf-1-q1": {
       "selectedIndex": 2,
       "correct": true,
@@ -158,8 +164,8 @@
     }
   },
   "missedQuestionIds": [],
-  "streakDays": 1,
-  "lastActiveDate": "2026-12-27",
+  "streakDays": 2,
+  "lastActiveDate": "2026-12-28",
   "drillHistory": [],
   "theme": "dark"
 }
