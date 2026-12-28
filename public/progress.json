@@ -1,7 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:40:39.601Z",
+  "updatedAt": "2026-12-28T07:40:50.634Z",
   "completedLessons": [
+    "client-server-urls-dns-ports",
     "conditionals-loops-range",
     "dicts-sets-comprehensions",
     "files-and-pathlib",
@@ -113,6 +114,12 @@
       "correct": true,
       "attempts": 1,
       "answeredAt": "2026-12-28T07:40:35.752Z"
+    },
+    "http-1-q3": {
+      "selectedIndex": 3,
+      "correct": true,
+      "attempts": 1,
+      "answeredAt": "2026-12-28T07:40:46.310Z"
     },
     "pf-1-q1": {
       "selectedIndex": 2,
